@@ -1,5 +1,5 @@
 
-# Culinária Italiana – Pipeline de Ontologia
+# Ontologia Explicada
 
 ## 1. Objetivo
 
