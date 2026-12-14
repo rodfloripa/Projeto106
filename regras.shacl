@@ -1,0 +1,19 @@
+@prefix ex: <http://example.org/italian-food#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:ConceptShape a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:message "Todo conceito precisa de prefLabel"
+    ] .
+
+ex:PizzaShape a sh:NodeShape ;
+    sh:targetClass ex:Pizza ;
+    sh:property [
+        sh:path ex:temIngrediente ;
+        sh:minCount 1 ;
+        sh:message "Pizza precisa ter ingrediente"
+    ] .

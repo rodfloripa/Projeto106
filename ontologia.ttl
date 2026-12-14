@@ -1,0 +1,12 @@
+@prefix ex: <http://example.org/italian-food#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:Alimento a owl:Class .
+ex:Prato a owl:Class ; rdfs:subClassOf ex:Alimento .
+ex:Pizza a owl:Class ; rdfs:subClassOf ex:Prato .
+ex:Ingrediente a owl:Class ; rdfs:subClassOf ex:Alimento .
+
+ex:temIngrediente a owl:ObjectProperty ;
+    rdfs:domain ex:Prato ;
+    rdfs:range ex:Ingrediente .

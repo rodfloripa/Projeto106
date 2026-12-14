@@ -1,0 +1,29 @@
+@prefix ex: <http://example.org/italian-food#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:Alimento a skos:Concept ;
+    skos:prefLabel "Alimento"@pt ;
+    skos:prefLabel "Alimento"@it .
+
+ex:Pasta a skos:Concept ;
+    skos:prefLabel "Pasta"@it ;
+    skos:prefLabel "Massa"@pt ;
+    skos:altLabel "Macarrão"@pt ;
+    skos:broader ex:Carboidrato ;
+    skos:related ex:Molho .
+
+ex:Spaghetti a skos:Concept ;
+    skos:prefLabel "Spaghetti"@it ;
+    skos:prefLabel "Espaguete"@pt ;
+    skos:broader ex:Pasta .
+
+ex:Pomodoro a skos:Concept ;
+    skos:prefLabel "Pomodoro"@it ;
+    skos:prefLabel "Tomate"@pt ;
+    skos:broader ex:Molho ;
+    skos:related ex:Pasta .
+
+ex:Pizza a skos:Concept ;
+    skos:prefLabel "Pizza"@it ;
+    skos:related ex:Mozzarella ;
+    skos:related ex:Pomodoro .
